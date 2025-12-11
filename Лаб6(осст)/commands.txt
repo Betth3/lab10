@@ -1,0 +1,64 @@
+    1  cd ~
+    2  mkdir -p ~/LinuxTasks
+    3  cd ~/LinuxTasks
+    4  mkdir -p ~/Tarasova/1/{2,3}
+    5  mkdir -p ~/Tarasova/4
+    6  ls -R ~/Tarasova > ~/LinuxTasks/task1.txt
+    7  cp /etc/group ~/Tarasova/1/group
+    8  cp /etc/group ~/Tarasova/1/2/group
+    9  cp /etc/group ~/Tarasova/1/3/group
+   10  cp /etc/group ~/Tarasova/4/group
+   11  ls -R ~/Tarasova > ~/LinuxTasks/task2.txt
+   12  file ~/Tarasova/1/group > ~/LinuxTasks/task3.txt
+   13  echo "" >> ~/LinuxTasks/task3.txt
+   14  file /bin/ls >> ~/LinuxTasks/task3.txt
+   15  echo "" >> ~/LinuxTasks/task3.txt
+   16  file /dev/sda >> ~/LinuxTasks/task3.txt
+   17  echo "" >> ~/LinuxTasks/task3.txt
+   18  file /dev/tty >> ~/LinuxTasks/task3.txt
+   19  ls -l /dev > ~/LinuxTasks/task4.txt
+   20  echo "" >> ~/LinuxTasks/task4.txt
+   21  echo "File types found in /dev:" >> ~/LinuxTasks/task4.txt
+   22  ecgo "- c: tty, null, random" >> ~/LinuxTasks/task4.txt
+   23  echo "- c: tty, null, random" >> ~/LinuxTasks/task4.txt
+   24  echo "- b: sda, sdb, nvme" >> ~/LinuxTasks/task4.txt
+   25  echo "- l: stderr, stdin, stdout" >> ~/LinuxTasks/task4.txt
+   26  echo "- s: log" >> ~/LinuxTasks/task4.txt
+   27  echo "- p: fuse" >> ~/LinuxTasks/task4.txt
+   28  echo "key -R:" >> ~/LinuxTasks/task5.txt
+   29  ls -R ~/Tarasova >> ~/LinuxTasks/task5.txt
+   30  echo "key -1:" >> ~/LinuxTasks/task5.txt
+   31  ls -1 /dev >> ~/LinuxTasks/task5.txt
+   32  echo "" >> ~/LinuxTasks/task5.txt
+   33  echo "key -m:" >> ~/LinuxTasks/task5.txt
+   34  ls -m /dev >> ~/LinuxTasks/task5.txt
+   35  echo "" >> ~/LinuxTasks/task5.txt
+   36  echo "--color:" >> ~/LinuxTasks/task5.txt
+   37  ls --color /dev >> ~/LinuxTasks/task5.txt
+   38  echo "" >> ~/LinuxTasks/task5.txt
+   39  echo "-t:" >> ~/LinuxTasks/task5.txt
+   40  ls -t /dev >> ~/LinuxTasks/task5.txt
+   41  echo "" >> ~/LinuxTasks/task5.txt
+   42  echo "-S:" >> ~/LinuxTasks/task5.txt
+   43  ls -S /dev >> ~/LinuxTasks/task5.txt
+   44  cat ~/LinuxTasks/task5.txt
+   45  ln ~/Tarasova/1/group ~/Tarasova/1/group_hard_link
+   46  ln -s ~/Tarasova/1/group ~/Tarasova/1/group_symbolic_link
+   47  ls -li ~/Tarasova/1/
+   48  echo "Original file:" >> ~/LinuxTasks/task6.txt
+   49  echo "Original file: ~/Tarasova/1/group" > ~/LinuxTasks/task6.txt
+   50  echo "Hard link: ~/Tarasova/1/group_hard_link" >> ~/LinuxTasks/task6.txt
+   51  echo "Symbolic link: ~/Tarasova/1/group_symbolic_link" >> ~/LinuxTasks/task6.txt
+   52  echo "" >> ~/LinuxTasks/task6.txt
+   53  echo "Files:" >> ~/LinuxTasks/task6.txt
+   54  ls -li ~/Tarasova/1/ >> ~/LinuxTasks/task6.txt
+   55  cat ~/LinuxTasks/task6.txt
+   56  ls -lt /usr/bin | head -20 > ~/LinuxTasks/task7.txt
+   57  cat ~/LinuxTasks/task7.txt
+   58  sudo mkdir -p /mnt/shared
+   59  history > commands.txt
+   60  sudo mount -t vboxsf shared /mnt/shared
+   61  ls /mnt/shared
+   62  cp ~/LinuxTasks/task*.txt /mnt/shared
+   63  ls /mnt/shared
+   64  history > commands.txt

@@ -1,0 +1,7 @@
+/home/ubuntu/Tarasova/1/group: ASCII text
+
+/bin/ls: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=3eca7e3905b37d48cf0a88b576faa7b95cc3097b, for GNU/Linux 3.2.0, stripped
+
+/dev/sda: block special (8/0)
+
+/dev/tty: character special (5/0)

@@ -1,0 +1,20 @@
+total 197745
+-rwxr-xr-x 1 root root        1622 Aug  5 17:38 acpidbg
+-rwxr-xr-x 1 root root     2250576 Aug  5 17:38 bpftrace
+-rwxr-xr-x 1 root root     1009016 Aug  5 17:38 bpftrace-aotrt
+-rwxr-xr-x 1 root root     1025280 Aug  5 17:38 btrfs
+-rwxr-xr-x 1 root root      590128 Aug  5 17:38 btrfs-convert
+-rwxr-xr-x 1 root root      532784 Aug  5 17:38 btrfs-find-root
+-rwxr-xr-x 1 root root      565552 Aug  5 17:38 btrfs-image
+-rwxr-xr-x 1 root root      532784 Aug  5 17:38 btrfs-map-logical
+-rwxr-xr-x 1 root root      528688 Aug  5 17:38 btrfs-select-super
+lrwxrwxrwx 1 root root           5 Aug  5 17:38 btrfsck -> btrfs
+-rwxr-xr-x 1 root root      557360 Aug  5 17:38 btrfstune
+-rwxr-xr-x 1 root root       23192 Aug  5 17:38 cifscreds
+-rwxr-xr-x 1 root root        1622 Aug  5 17:38 cpupower
+-rwxr-xr-x 1 root root       22840 Aug  5 17:38 efibootdump
+-rwxr-xr-x 1 root root       48832 Aug  5 17:38 efibootmgr
+-rwxr-xr-x 1 root root        2112 Aug  5 17:38 finalrd
+-rwxr-xr-x 1 root root       27072 Aug  5 17:38 gencat
+-rwxr-xr-x 1 root root       18744 Aug  5 17:38 getcifsacl
+lrwxrwxrwx 1 root root          34 Aug  5 17:38 grub-ntldr-img -> ../lib/grub/i386-pc/grub-ntldr-img

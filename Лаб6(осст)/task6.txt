@@ -1,0 +1,11 @@
+Original file: ~/Tarasova/1/group
+Hard link: ~/Tarasova/1/group_hard_link
+Symbolic link: ~/Tarasova/1/group_symbolic_link
+
+Files:
+total 8
+1781 drwxrwxr-x 2 ubuntu ubuntu   60 Dec  9 18:56 2
+1782 drwxrwxr-x 2 ubuntu ubuntu   60 Dec  9 18:57 3
+2081 -rw-r--r-- 2 ubuntu ubuntu 1256 Dec  9 18:56 group
+2081 -rw-r--r-- 2 ubuntu ubuntu 1256 Dec  9 18:56 group_hard_link
+2180 lrwxrwxrwx 1 ubuntu ubuntu   29 Dec  9 20:14 group_symbolic_link -> /home/ubuntu/Tarasova/1/group

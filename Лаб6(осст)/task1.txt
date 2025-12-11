@@ -1,0 +1,13 @@
+/home/ubuntu/Tarasova:
+1
+4
+
+/home/ubuntu/Tarasova/1:
+2
+3
+
+/home/ubuntu/Tarasova/1/2:
+
+/home/ubuntu/Tarasova/1/3:
+
+/home/ubuntu/Tarasova/4:
