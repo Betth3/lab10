@@ -1,0 +1,20 @@
+Module                  Size  Used by
+vboxsf                 45056  1
+btrfs                2088960  0
+blake2b_generic        20480  0
+ufs                   114688  0
+qnx4                   12288  0
+hfsplus               139264  0
+hfs                    77824  0
+minix                  45056  0
+msdos                  16384  0
+jfs                   294912  0
+nls_ucs2_utils          8192  1 jfs
+xfs                  2662400  0
+snd_seq_dummy          12288  0
+snd_hrtimer            12288  1
+qrtr                   53248  2
+binfmt_misc            24576  1
+zfs                  6770688  6
+spl                   192512  1 zfs
+snd_intel8x0           53248  1

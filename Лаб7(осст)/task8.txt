@@ -1,0 +1,5 @@
+6.0G	/cdrom
+4.8G	/usr
+3.8G	/rofs
+3.7G	/snap
+1.7G	/var

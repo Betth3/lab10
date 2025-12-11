@@ -1,0 +1,3 @@
+PID\Threads\State\Process
+2544\  17\  Ssl\  gnome-shell
+4435\  16\  Sl\  nautilus

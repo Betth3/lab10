@@ -1,0 +1,6 @@
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+ubuntu      5886  100  0.1  22720  4592 pts/0    R+   22:29   0:00 ps aux --sort=-%cpu
+ubuntu      2544  1.2  9.4 3893280 377584 ?      Ssl  18:18   3:01 /usr/bin/gnome-shell
+ubuntu      2258  1.0  2.5 320520 101476 tty2    Sl+  18:18   2:35 /usr/lib/xorg/Xorg vt2 -displayfd 3 -auth /run/user/1000/gdm/Xauthority -nolisten tcp -background none -noreset -keeptty -novtswitch -verbose 3
+ubuntu      5680  0.3  1.3 850404 54036 ?        Ssl  22:16   0:02 /usr/libexec/gnome-terminal-server
+ubuntu      4435  0.2  9.5 1776924 382008 ?      Sl   18:20   0:37 /usr/bin/nautilus --gapplication-service
