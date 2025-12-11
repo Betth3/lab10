@@ -1,0 +1,2 @@
+﻿$items = Get-ChildItem -Path "C:\Windows" | Where-Object { $_.Name -like "SY*" } | Sort-Object CreationTime | Select-Object Name, CreationTime
+$items | ConvertTo-Html -Property Name, CreationTime -Title "Файлы и папки" | Out-File -FilePath 'items.html' -Encoding UTF8

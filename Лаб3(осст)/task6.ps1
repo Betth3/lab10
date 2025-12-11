@@ -1,0 +1,2 @@
+﻿$processes = Get-Process | Where-Object { $_.Id -gt 40 } | Where-Object { $_.StartTime } | Sort-Object StartTime | Select-Object Id, ProcessName, StartTime
+$processes | Out-File -FilePath 'processes.txt'

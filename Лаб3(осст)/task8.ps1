@@ -1,0 +1,2 @@
+﻿$size = Get-ChildItem -Path "C:\Windows" -Recurse -Include "*.bmp","*.jpg" -ErrorAction SilentlyContinue | Measure-Object -Property Length -Sum
+"Суммарный объём графических файлов: $($size.Sum / 1MB) МБ"
