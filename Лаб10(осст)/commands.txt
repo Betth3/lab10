@@ -1,0 +1,20 @@
+    1  cd ~
+    2  stat --help
+    3  nano fact.sh
+    4  chmod +x fact.sh
+    5  cat fact.sh
+    6  ./fact.sh
+    7  nano fib.sh
+    8  chmod +x fib.sh
+    9  cat fib.sh
+   10  ./fib.sh
+   11  nano biggest.sh
+   12  chmod +x biggest.sh
+   13  cat biggest.sh
+   14  ./biggest.sh
+   15  rm biggest.sh
+   16  nano biggest.sh
+   17  chmod +x biggest.sh
+   18  ./biggest.sh
+   19  cat biggest.sh
+   20  history > commands.txt
