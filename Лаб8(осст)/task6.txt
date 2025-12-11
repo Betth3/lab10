@@ -1,0 +1,9 @@
+Sticky prevents files from being deleted by other users
+Only the owner of a file can delete that file
+total 0
+drwxrwxrwt  2 ubuntu ubuntu  80 Dec 10 09:26 .
+drwxr-x--- 19 ubuntu ubuntu 480 Dec 10 09:25 ..
+-rw-rw-r--  1 a      g21      0 Dec 10 09:26 file_from_a.txt
+-rw-rw-r--  1 b      g21      0 Dec 10 09:26 file_from_b.txt
+
+Sticky protects and does not delete files

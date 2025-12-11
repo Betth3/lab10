@@ -1,0 +1,4 @@
+SGID(Set Group ID) is a bit 2 at the beginning
+2755 (rwxr-sr-x)
+'s' instead of 'x' means SGID
+-rwxr-sr-x 1 ubuntu ubuntu 0 Dec 10 09:39 /home/ubuntu/b/a_copy.txt

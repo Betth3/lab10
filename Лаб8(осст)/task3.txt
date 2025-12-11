@@ -1,0 +1,15 @@
+Catalogs:
+drwxrwxr-x  2 ubuntu ubuntu   60 Dec 10 08:36 a
+drwxrwxr-x  2 ubuntu ubuntu   60 Dec 10 08:37 b
+
+User files a:
+total 0
+drwxrwxr-x  2 ubuntu ubuntu  60 Dec 10 08:36 .
+drwxr-x--- 18 ubuntu ubuntu 460 Dec 10 08:37 ..
+-rw-rw-r--  1 ubuntu ubuntu   0 Dec 10 08:36 a.txt
+
+User files b:
+total 0
+drwxrwxr-x  2 ubuntu ubuntu  60 Dec 10 08:37 .
+drwxr-x--- 18 ubuntu ubuntu 460 Dec 10 08:37 ..
+-rw-rw-r--  1 ubuntu ubuntu   0 Dec 10 08:37 b.txt

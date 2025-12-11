@@ -1,0 +1,19 @@
+r(read)=4
+w(write)=2
+x(execute)=1
+For file: owner: r+w=4+2=6; group: r=4; others=0; 640
+For catalog: owner: r+w+x=4+2+1=7; group: r+x=4+1=5; others=0; 750
+
+Directory access rights:
+drwxr-x---  2 ubuntu ubuntu   60 Dec 10 08:36 a
+drwxr-x---  2 ubuntu ubuntu   60 Dec 10 08:37 b
+File rights in a:
+total 0
+drwxr-x---  2 ubuntu ubuntu  60 Dec 10 08:36 .
+drwxr-x--- 18 ubuntu ubuntu 460 Dec 10 08:37 ..
+-rw-r-----  1 ubuntu ubuntu   0 Dec 10 08:36 a.txt
+File rights in b:
+total 0
+drwxr-x---  2 ubuntu ubuntu  60 Dec 10 08:37 .
+drwxr-x--- 18 ubuntu ubuntu 460 Dec 10 08:37 ..
+-rw-r-----  1 ubuntu ubuntu   0 Dec 10 08:37 b.txt

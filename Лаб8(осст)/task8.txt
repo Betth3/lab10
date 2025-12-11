@@ -1,0 +1,10 @@
+# file: home/ubuntu/b/a_copy.txt
+# owner: ubuntu
+# group: ubuntu
+# flags: -s-
+user::rwx
+group::r-x
+other::r-x
+
+
+ACL is supported

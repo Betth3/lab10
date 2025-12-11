@@ -1,0 +1,117 @@
+    1  cd ~
+    2  mkdir -p ~/Lab8
+    3  cd ~/Lab8
+    4  sudo groupadd g21 > ~/Lab8/task1.txt
+    5  sudo useradd -g g21 a >> ~/Lab8/task1.txt
+    6  echo "" >> ~/Lab8/task1.txt
+    7  echo "User verification:" >> ~/Lab8/task1.txt
+    8  is a >> ~/Lab8/task1.txt
+    9  id a >> ~/Lab8/task1.txt
+   10  groups a >> ~/Lab8/task1.txt
+   11  cat ~/Lab8/task1.txt
+   12  gnome-control-center
+   13  id b
+   14  id b > ~/Lab8/task2.txt
+   15  groups b >> ~/Lab8/task2.txt
+   16  cat ~/Lab8/task2.txt
+   17  mkdir -p ~/a
+   18  touch ~/a/a.txt
+   19  mkdir -p ~/b
+   20  touch ~/b/b.txt
+   21  echo "Catalogs:" > ~/Lab8/task3.txt
+   22  ls -la ~/ | grep -E "^d.*[ab]$" >> ~/Lab8/task3.txt
+   23  echo "" >> ~/Lab8/task3.txt
+   24  echo "User files a:" >> ~/Lab8/task3.txt
+   25  ls -la ~/a/ >> ~/Lab8/task3.txt
+   26  echo "" >> ~/Lab8/task3.txt
+   27  echo "User files b:" >> ~/Lab8/task3.txt
+   28  ls -la ~/b/ >> ~/Lab8/task3.txt
+   29  cat ~/Lab8/task3.txt
+   30  echo "r(read)=4" > ~/Lab8/task4.txt
+   31  echo "w(write)=2" >> ~/Lab8/task4.txt
+   32  echo "x(execute)=1" >> ~/Lab8/task4.txt
+   33  echo "For file: owner: r+w=4+2=6; group: r=4; others=0; 640" >> ~/Lab8/task4.txt
+   34  echo "For catalog: owner: r+w+x=4+2+1=7; group: r+x=4+1=5; others=0; 750" >> ~/Lab8/task4.txt
+   35  chmod 640 ~/a/a.txt
+   36  chmod 750 ~/a
+   37  chmod 640 ~/b/b.txt
+   38  chmod 750 ~/b
+   39  echo "" >> ~/Lab8/task4.txt
+   40  echo "Directory access rights:" >> ~/Lab8/task4.txt
+   41  ls -la ~/ | grep -E "^d.*[ab]$" >> ~/Lab8/task4.txt
+   42  echo "File rights in a:" >> ~/Lab8/task4.txt
+   43  ls -la ~/a/ >> ~/Lab8/task4.txt
+   44  echo "File rights in b:" >> ~/Lab8/task4.txt
+   45  ls -la ~/b/ >> ~/Lab8/task4.txt
+   46  cat ~/Lab8/task4.txt
+   47  echo "without sticky: 750" > ~/Lab8/task5.txt
+   48  echo "with sticky: 1750" >> ~/Lab8/task5.txt
+   49  echo "1000(sticky) + 750 = 1750" >> ~/Lab8/task5.txt
+   50  chmod 1750 ~/a
+   51  echo "" >> ~/Lab8/task5.txt
+   52  echo "Sticky in a:" >> ~/Lab8/task5.txt
+   53  ls -la ~/ | grep a >> ~/Lab8/task5.txt
+   54  echo "" >> ~/Lab8/task5.txt
+   55  echo "in drwxr-x--T "T" instead of "x"" >> ~/Lab8/task5.txt
+   56  cat ~/Lab8/task5.txt
+   57  echo "Sticky prevents files from being deleted by other users" > ~/Lab8/task6.txt
+   58  echo "Only the owner of a file can delete that file" >> ~/Lab8/task6.txt
+   59  mkdir -p ~/sticky_test
+   60  chmod 1777 ~/sticky_test
+   61  cp ~/a/a.txt ~/sticky_test/file_from_a.txt
+   62  cp ~/b/b.txt ~/sticky_test/file_from_b.txt
+   63  ls -la ~/sticky_test
+   64  rm ~/sticky_test/file_from_a.txt
+   65  rm ~/sticky_test/file_from_b.txt
+   66  sudo -u a touch ~/sticky_test/file_from_a.txt
+   67  ls -ld ~/sticky_test
+   68  id a
+   69  id b
+   70  sudo -u a touch ~/sticky_test/file_from_a.txt
+   71  chmod 1777 ~/sticky_test
+   72  rm ~/sticky_test/file_from_a.txt
+   73  rm -rf ~/sticky_test
+   74  mkdir ~/stiky_test
+   75  chmod 1777 ~/sticky_test
+   76  rm -rf ~/stiky_test
+   77  mkdir ~/sticky_test
+   78  chmod 1777 ~/sticky_test
+   79  ls -ld ~/sticky_test
+   80  touch ~/sticky_test/file_from_a.txt
+   81  touch ~/sticky_test/file_from_b.txt
+   82  sudo chown a:a ~/sticky_test/file_from_a.txt
+   83  sudo chown a:g21 ~/sticky_test/file_from_a.txt
+   84  sudo chown b:g22 ~/sticky_test/file_from_b.txt
+   85  sudo chown b:g21 ~/sticky_test/file_from_b.txt
+   86  ls -la ~/sticky_test
+   87  rm ~/sticky_test/file_from_a.txt
+   88  ls -la ~/sticky_test/ >> ~/Lab8/task6.txt
+   89  echo "" >> ~/Lab8/task6.txt
+   90  echo "Sticky protects and does not delete files" >> ~/Lab8/task6.txt
+   91  cat ~/Lab8/task6.txt
+   92  cp ~/a/a.txt ~/b/a_copy.txt
+   93  ls -l ~/b/
+   94  cnmod 2755 ~/b/a_copy.txt
+   95  chmod 2755 ~/b/a_copy.txt
+   96  ls -l ~/b/a_copy.txt
+   97  echo "SGID(Set Group ID) is a bit 2 at the beginning" > ~/Lab8/task7.txt
+   98  echo "2755 (rwxr-sr-x)" >> ~/Lab8/task7.txt
+   99  echo "'s' instead of 'x' means SGID" >> ~/Lab8/task7.txt
+  100  ls -l ~/b/a_copy.txt >> ~/Lab8/task7.txt
+  101  cat ~/Lab8/task7.txt
+  102  mount | grep acl
+  103  getfacl ~/b/a_copy.txt
+  104  getfacl ~/b/a_copy.txt >> ~/Lab8/task8.txt
+  105  echo "" >> ~/Lab8/task8.txt
+  106  echo "ACL is supported" >> ~/Lab8/task8.txt
+  107  cat ~/Lab8/task8.txt
+  108  setfacl -m d:u::rwx ~/b
+  109  setfacl -m d:g::rx ~/b
+  110  setfacl -m d:0::rx ~/b
+  111  setfacl -m d:o::rx ~/b
+  112  getfacl ~/b
+  113  getfacl ~/b > ~/Lab8/task9.txt
+  114  cat ~/Lab8/task9.txt
+  115  sudo mkdir -p /mnt/lab8
+  116  sudo mount -t vboxsf lab8 /mnt/lab8
+  117  history > commands.txt

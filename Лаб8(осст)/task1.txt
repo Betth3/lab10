@@ -1,0 +1,4 @@
+
+User verification:
+uid=1002(a) gid=1002(g21) groups=1002(g21)
+a : g21
