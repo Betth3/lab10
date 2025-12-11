@@ -1,0 +1,65 @@
+    1  cd ~
+    2  hexdump -C /bin/sort | head -50
+    3  strings /bin/sort | head -50
+    4  sudo apt install binutils
+    5  strings /bin/sort | head -50
+    6  find /etc -type f -o -type d | wc -l
+    7  ps aux | wc -l
+    8  ps aux | grep manager | grep -v grep
+    9  cat > numbers.txt << EOF
+123
+178
+176
+755
+713
+873
+EOF
+
+   10  grep "7[135]" numbers.txt
+   11  cat > words.txt << EOF
+starfish
+starless
+samscripter
+stellar
+microsrar
+ascender
+sacrifice
+scalar
+EOF
+
+   12  grep "^s.*r$" words.txt
+   13  cat > emails.txt << EOF
+john@example.com
+test_user@mail.org
+admin123@site.net
+user@domain
+EOF
+
+   14  grep "^[a-z]+@[a-z]+.[a-z]+$" emails.txt
+   15  grep "^[a-z]*@[a-z]*.[a-z]*$" emails.txt
+   16  grep -E "^[a-zA-Z0-9._+-]+@[a-zA-Z0-9.-]+.[a-zA-Z]{2,}$" emails.txt
+   17  cat > ips.txt << EOF
+127.0.0.1
+255.255.255.255
+12.34.56
+123.256.0.0
+1.23.099.255
+0.79.378.111
+EOF
+
+   18  echo "127.0.0.1" | tr '.' '-'
+   19  grep -E "^(([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5]).){3}([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])$" ips.txt
+   20  cat > phones.txt << EOF
+000
+001
+050
+399
+0
+100
+400
+505
+900
+EOF
+
+   21  grep -E "^([0-2][0-9]{2}|3[0-8][0-9]|39[0-9])$" phones.txt
+   22  history > ~/lab9.txt
